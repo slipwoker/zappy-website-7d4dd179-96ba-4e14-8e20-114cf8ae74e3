@@ -1,0 +1,100 @@
+# בית הבושם — Generative Engine Optimization Map
+
+> A perfume or fragrance business looking to establish an online presence. The brand revolves around the world of scents and fragrances, but specific identity, personality, and unique elements have not yet been described.
+
+---
+
+## Pages
+
+### בית
+https://example.com
+ברוכים הבאים לבית הבושם — המקום שבו כל ניחוח מספר סיפור. בחרו מתוך מגוון עצום של בשמים יוקרתיים לאישה ולגבר ומצאו את הריח שמגדיר אתכם.
+
+### פילוסופיית הניחוח
+https://example.com/fragrance-philosophy
+כל בושם הוא יצירת אמנות. גלו את הפילוסופיה העמוקה שמנחה את בית הבושם ביצירת ניחוחות שנוגעים בנשמה, מעוררים זיכרונות ומספרים את הסיפור שלכם.
+
+### רגעי מתנה
+https://example.com/gift-moments
+מחפשים מתנה שתישאר בזיכרון לנצח? בשמי בית הבושם הם המתנה המושלמת לכל אירוע. בחרו מבחר בשמים מיוחדים לאישה ולגבר ועטפו כל רגע בקסם של ריח.
+
+### צור קשר
+https://example.com/contact
+יש לכם שאלה או רוצים ייעוץ אישי בבחירת הבושם המושלם? צוות המומחים של בית הבושם כאן בשבילכם. צרו קשר עוד היום ונמצא יחד את הניחוח שמדבר אליכם.
+
+### Products
+https://example.com/products
+המוצרים שלנו - בית הבושם
+
+### Cart
+https://example.com/cart
+עגלת הקניות שלך
+
+### Checkout
+https://example.com/checkout
+תשלום
+
+### Login
+https://example.com/login
+התחברות לקוחות
+
+### Account
+https://example.com/account
+החשבון שלי
+
+### Order Success
+https://example.com/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - בית הבושם
+
+### Category
+https://example.com/category/:slug
+מוצרים - בית הבושם
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About בית הבושם
+A perfume or fragrance business looking to establish an online presence. The brand revolves around the world of scents and fragrances, but specific identity, personality, and unique elements have not yet been described.
+
+## Target Audience
+- חובבי בשמים יוקרתיים
+- קוני מתנות
+- מקצוענים צעירים
+
+## Industry
+Perfume & Fragrance
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
